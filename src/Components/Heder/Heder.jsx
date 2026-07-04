@@ -1,5 +1,5 @@
 import scss from "./Heder.module.scss";
-import revo from "../../assets/revo_Logo.svg";
+import revo from "../../assets/revo_logo.svg";
 import Fon from "../../assets/Fon.svg";
 import Corzin from "../../assets/IC_CART.svg";
 import Btn from "../../assets/BTN_PLAY.svg";
