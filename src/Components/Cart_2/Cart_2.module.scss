@@ -1,0 +1,107 @@
+.Cart_2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  padding: 6vw;
+  background: linear-gradient(90deg, #415167 30%, #ffffff 30%);
+
+  span {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 24px;
+    color: #415167;
+    letter-spacing: 0%;
+  }
+
+  h1 {
+    font-size: 30px;
+    font-weight: 900;
+    color: #415167;
+    line-height: 34px;
+    letter-spacing: 0%;
+    padding-bottom: 4vw;
+  }
+
+  .container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+
+    .bloc {
+      display: flex;
+      flex-direction: column;
+      background-color: #ffffff;
+      box-shadow: 0px 1px 10px 1px #0000003b;
+
+      .title {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        padding: 40px;
+
+        p {
+          display: flex;
+          align-items: center;
+          gap: 20px;
+          font-size: 20px;
+          font-weight: 600;
+          line-height: 24px;
+          letter-spacing: 0%;
+          color: #c7a17a;
+
+          span {
+            font-size: 14px;
+            font-weight: 300;
+            line-height: 100%;
+            letter-spacing: 0%;
+            color: #415167;
+            text-decoration: line-through;
+            padding-bottom: 0;
+          }
+        }
+
+        h3 {
+          font-size: 24px;
+          font-weight: 700;
+          color: #232c38;
+          line-height: 28px;
+          letter-spacing: 0%;
+        }
+
+        span {
+          font-size: 16px;
+          font-weight: 300;
+          color: #151d28;
+          line-height: 100%;
+          letter-spacing: 0%;
+          padding-bottom: 20px;
+        }
+
+        .contai_button {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+
+          button {
+            padding: 10px 30px;
+            border-radius: 19px;
+            font-size: 16px;
+            font-weight: 700;
+            color: #415167;
+            background-color: #ffffff;
+            line-height: 100%;
+            letter-spacing: 0%;
+            border: none;
+            transition: 0.3s;
+
+            &:hover {
+              background-color: #c7a17a;
+              color: #f9fbff;
+            }
+          }
+        }
+      }
+    }
+  }
+}
